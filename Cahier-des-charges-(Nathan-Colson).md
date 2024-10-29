@@ -97,11 +97,15 @@ Le budget alloué est de **10 000 à 15 000 EUR** pour l’ensemble des phases d
 
 ### **7. Échéancier et gestion du projet**
 
-Le projet s'étale sur **6 mois** avec les étapes suivantes :
-   - **Conception et maquettage** : 1 mois
-   - **Développement fonctionnel** : 3 mois
-   - **Tests et ajustements** : 1 à 2 mois
-   - **Livraison finale** : Fin du 6e mois
+Voici les moments clés où un retour serait idéal :
+
+- Après la conception et le maquettage initial (fin du 1er mois) : Pour valider le design général, l’interface, et les fonctionnalités principales sur maquette.
+
+- À mi-parcours du développement fonctionnel (fin du 2e mois) : Permet d’évaluer les fonctionnalités de base déjà intégrées, comme la création de flashcards et l’organisation en sets.
+
+- Avant les tests utilisateurs (fin du 4e mois) : Un retour ici permettra de vérifier l’application presque finalisée, avant qu’elle ne soit testée en conditions réelles.
+
+- Pendant la phase de tests utilisateurs et ajustements (5e à 6e mois) : Des retours réguliers durant les tests pour ajuster l’application en fonction des réactions et des suggestions de Jean-Révise.
 
 Un prototype MVP inclura les fonctionnalités de base telles que la création de flashcards, un mode de révision simple, et un tableau de bord minimaliste.
 
