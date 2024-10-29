@@ -1,0 +1,117 @@
+### **Cahier des charges de l'application de flashcards pour Jean-Révise Mémorator**
+
+**Client** : Jean-Révise Mémorator  
+**Produit** : Application de flashcards pour ordinateur  
+**Date** : 14 octobre 2024  
+**Budget estimé** : 10 000 - 15 000 EUR  
+**Durée estimée de développement** : 3 à 6 mois
+
+---
+
+### **1. Contexte et présentation du client**
+
+Jean-Révise Mémorator est un passionné de savoir, constamment à la recherche d'un moyen d'organiser et de mémoriser plus efficacement les informations qu’il acquiert. Son besoin central est de disposer d'une **application de flashcards locale** qui permet une gestion autonome de ses connaissances sans connexion internet. 
+
+Cette application devra être **ludique**, **interactive** et centrée sur des techniques de mémorisation actives pour une expérience d’apprentissage optimisée et plaisante. Jean-Révise recherche une solution simple mais puissante, sans interface mobile ni web, et dédiée exclusivement aux ordinateurs.
+
+---
+
+### **2. Objectifs du projet**
+
+L’objectif est de créer un outil unique pour :
+- **Autonomie complète hors ligne** : Une application utilisable sans connexion internet.
+- **Interface intuitive et ludique** : Faciliter la prise en main avec des éléments gamifiés.
+- **Optimisation de la mémorisation** : Basée sur la **répétition espacée (SRS)** et la personnalisation des contenus.
+- **Personnalisation des cartes** : Possibilité d’ajouter du texte, des images et du son pour varier les supports de mémorisation.
+
+---
+
+### **3. Utilisateurs et cible**
+
+L’utilisateur principal est Jean-Révise Mémorator, désireux d’optimiser sa révision de manière interactive. Il cherche un outil **simple à utiliser** et qui ne demande pas de connaissances techniques. Son besoin repose sur une application locale qui centralise toutes ses informations sans dépendance à une connexion externe.
+
+---
+
+### **4. Demandes fonctionnelles**
+
+Les fonctionnalités sont organisées pour couvrir les besoins de Jean-Révise en matière de création, organisation, révision et suivi de progression.
+
+#### **4.1 Gestion des flashcards**
+   - **Création de flashcards** : Jean-Révise pourra concevoir des cartes intégrant du texte, des images et des sons pour des révisions enrichies.
+   - **Organisation par sets et tags** : Les cartes pourront être regroupées par thèmes, catégories ou tags pour une gestion structurée.
+   - **Import/Export** : Formats compatibles (CSV, Excel) pour partager, sauvegarder ou ajouter des contenus externes.
+   - **Révision des flashcards** : Options de visualisation (recto, verso, avec ou sans média associé).
+
+#### **4.2 Répétition espacée (SRS)**
+   - **Algorithme SRS** : Adaptation automatique de la fréquence de révision en fonction des performances, permettant une rétention optimisée.
+   - **Suivi des performances** : Suivi statistique du taux de rétention et des cartes maîtrisées.
+
+#### **4.3 Modes de révision**
+   - **Mode standard** : Affichage recto/verso.
+   - **Mode actif** : L’utilisateur doit entrer une réponse pour valider ses connaissances.
+   - **Mode chronométré** : Révision en temps limité pour une mémorisation rapide.
+   - **Mode "révision surprise"** : Mélange de cartes de plusieurs sets pour une révision croisée.
+   - **Défis quotidiens** : Objectifs de révision définis (ex : 50 cartes par jour).
+
+#### **4.4 Gamification**
+   - **Badges et récompenses** : Déblocage de badges pour accomplissements spécifiques (ex : mémoriser toutes les capitales).
+   - **Progression visible** : Barres de progression par set, rendant la progression motivante.
+
+#### **4.5 Statistiques d’apprentissage**
+   - **Suivi des sessions** : Temps de révision, taux de bonnes réponses.
+   - **Visualisation graphique** : Graphiques montrant les performances et les progrès dans le temps.
+   - **Analyse des erreurs** : Mise en avant des cartes souvent oubliées pour une révision ciblée.
+
+#### **4.6 Notifications et rappels**
+   - **Rappels quotidiens** : Notifications pour assurer une régularité dans les révisions.
+   - **Alertes de révision optimale** : Propositions de révision basées sur l’algorithme SRS et les performances.
+
+---
+
+### **5. Exigences non fonctionnelles**
+
+#### **5.1 Spécifications techniques**
+   - **Plateforme cible** : Compatible avec **Windows**, **MacOS** et éventuellement **Linux**.
+   - **Langages et technologies** : python3 recommandé pour assurer la maintenabilité.
+   - **Mode hors ligne** : Totalement autonome une fois installée.
+   - **Installation** : Simple, via un exécutable ou un package en fonction du système.
+   - **Mise à jour** : Via fichier téléchargé manuellement (pas d'accès direct internet).
+
+#### **5.2 UI/UX (Interface et expérience utilisateur)**
+   - **Interface ludique** : Interactive, avec badges, icônes, et choix de thèmes visuels (ex : "Savant", "Explorateur").
+   - **Accessibilité** : Utilisation de raccourcis clavier pour naviguer rapidement.
+   - **Mode nuit et jour** : Pour éviter la fatigue visuelle lors de sessions prolongées.
+   - **Affichage des statistiques** : Tableau de bord clair et intuitif.
+
+#### **5.3 Contraintes**
+   - **Fonctionnement local** : Aucune donnée n’est stockée en ligne.
+   - **Performance** : L’application doit être légère et fluide, sans ralentir le système.
+
+---
+
+### **6. Enveloppe budgétaire**
+
+Le budget alloué est de **10 000 à 15 000 EUR** pour l’ensemble des phases de développement : conception, tests, assurance qualité, et conception de l’interface.
+
+---
+
+### **7. Échéancier et gestion du projet**
+
+Le projet s'étale sur **6 mois** avec les étapes suivantes :
+   - **Conception et maquettage** : 1 mois
+   - **Développement fonctionnel** : 3 mois
+   - **Tests et ajustements** : 1 à 2 mois
+   - **Livraison finale** : Fin du 6e mois
+
+Un prototype MVP inclura les fonctionnalités de base telles que la création de flashcards, un mode de révision simple, et un tableau de bord minimaliste.
+
+---
+
+### **8. Critères de succès**
+
+L'application sera considérée réussie si elle :
+- **Fonctionne sans connexion** sur un ordinateur.
+- **Assure une création, organisation et révision fluide des flashcards**.
+- **Intègre efficacement le SRS** pour une mémorisation optimale.
+- **Fournit une interface intuitive et engageante** avec des options de suivi de progression motivantes. 
+
