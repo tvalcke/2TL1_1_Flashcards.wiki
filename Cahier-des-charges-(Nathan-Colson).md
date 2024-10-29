@@ -107,11 +107,30 @@ Voici les moments clés où un retour serait idéal :
 
 - Pendant la phase de tests utilisateurs et ajustements (5e à 6e mois) : Des retours réguliers durant les tests pour ajuster l’application en fonction des réactions et des suggestions de Jean-Révise.
 
-Un prototype MVP inclura les fonctionnalités de base telles que la création de flashcards, un mode de révision simple, et un tableau de bord minimaliste.
+
+---
+# 8.Prototype/MVP
+
+Contenu du MVP :
+Création et gestion de flashcards :
+
+- Fonctionnalité de création de cartes avec du texte simple.
+- Organisation des cartes en sets pour regrouper par thèmes ou matières.
+Mode de révision basique :
+
+- Un mode standard permettant la révision en recto/verso, où Jean-Révise peut afficher une question sur le recto et vérifier sa réponse en retournant la carte.
+- Algorithme de répétition espacée (SRS) basique :
+
+Une première version simple du SRS, qui ajuste la fréquence des révisions en fonction des réussites et erreurs de Jean-Révise.
+Statistiques minimales :
+
+- Affichage d’informations basiques sur le nombre de cartes révisées et le pourcentage de bonnes réponses pour un suivi élémentaire des progrès.
+Objectif du MVP :
+- L’objectif est de tester la création, la gestion et la révision des flashcards, ainsi que de vérifier la logique de répétition espacée pour voir si elle répond aux attentes de Jean-Révise en matière de mémorisation.
 
 ---
 
-### **8. Critères de succès**
+### **9. Critères de succès**
 
 L'application sera considérée réussie si elle :
 - **Fonctionne sans connexion** sur un ordinateur.
