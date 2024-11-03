@@ -5,6 +5,8 @@
 **Date** : 14 octobre 2024  
 **Budget estimé** : 10 000 - 15 000 EUR  
 **Durée estimée de développement** : 3 à 6 mois
+**Les Prestataires** : Préat Thomas - Hertmans Mathéo - Valcke Tristan - Colson Nathan (2TL1-1)
+
 
 ---
 
