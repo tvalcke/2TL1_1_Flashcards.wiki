@@ -1,4 +1,4 @@
-### **Cahier des charges de l'application de flashcards pour Jean-Révise Mémorator**
+# Cahier des charges de l'application de flashcards pour Jean-Révise Mémorator
 
 **Client** : Jean-Révise Mémorator  
 **Produit** : Application de flashcards pour ordinateur  
