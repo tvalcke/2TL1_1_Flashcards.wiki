@@ -23,4 +23,6 @@ il y a égalementr des fonctions qui ont spawn et il faut voir si on peut pas le
 ## dark mode
 Si on a le temps on peut gérer le dark mode mais c'est moins grave
 
+j'ai aussi créé un dossier idées de design, j'ai fait un truc trèèèès vite fait sur figma mais on pourra faire des trucs plus aboutis pour la version finale
+
 voila les boys
