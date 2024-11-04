@@ -8,8 +8,6 @@
 
 **Les Prestataires** : Préat Thomas - Hertmans Mathéo - Valcke Tristan - Colson Nathan (2TL1-1)
 
-**Lien du chatbot** : https://chatgpt.com/share/6727841a-d38c-8011-9729-540a1f88eff7
-
 
 ---
 
