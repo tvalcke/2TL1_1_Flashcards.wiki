@@ -13,7 +13,7 @@ j'ai écrit les fonctions qui permettent de faire ca mais il faut trouver un moy
 J'ai un problème de chemin, à la ligne 181 (actuelle) le code ne trouve pas l'image mais ca c'est pas grave pour le mvp. par contre j'ai du mettre un chemin absolu pour aller lire à écrire dans le .csv pcq je n'arrive pas à l'atteindre et je trouve ca bizarre ...
 
 ## Mise en page
-La mise en page est immonde, c'est complètement en désordre il faut absolume,nt réorgniser ca pcq meme moi qu iait codé je trouve ca moche .😂
++- fait par bibi, ca reste à améliorer mais je vous laisse l'honneur
 
 ## réorganiser le code
 le code fgait vraiment la tronche, il y a une fonction à la fin qui faudrait réécrire et fusionner avec celle dans la class Application
