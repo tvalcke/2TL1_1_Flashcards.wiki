@@ -4,8 +4,7 @@ La plupart est fait mais il rest edu boulot les gars
 Il faut, pour finir le MVP : QUI JE RAPPELLE EST CE VENDREDI !!!!
 
 ## Set
-Ajouter l'option pour choisir quel set de cartes on veut étudier donc il faut également créer une fonction qui va sort les cartes
-j'ai aussi ajouté la class 'Set' qu'il faudra ajouter dans l'UML
+C'est fait par bibi
 
 ## Révision dans le temps
 j'ai écrit les fonctions qui permettent de faire ca mais il faut trouver un moyen d'avoir comme une 'mémoire' et je capte pas comment donc je fais appel à votre génie
