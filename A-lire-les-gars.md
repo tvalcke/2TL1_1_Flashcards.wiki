@@ -20,7 +20,7 @@ le code fgait vraiment la tronche, il y a une fonction à la fin qui faudrait r�
 il y a égalementr des fonctions qui ont spawn et il faut voir si on peut pas les incruster dans certaines classes pour que ce soit plus propre.
 
 ## dark mode
-dark mode presque fini, j'arrive juste pas a refresh le drop down menu quand on passe en dark
+dark mode presque fini, j'arrive juste pas a refresh le drop down menu quand on passe en dark + les titres du truc pour add une card reste blanc
 
 j'ai aussi créé un dossier idées de design, j'ai fait un truc trèèèès vite fait sur figma mais on pourra faire des trucs plus aboutis pour la version finale
 
