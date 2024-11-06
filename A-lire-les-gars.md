@@ -20,7 +20,7 @@ le code fgait vraiment la tronche, il y a une fonction à la fin qui faudrait r�
 il y a égalementr des fonctions qui ont spawn et il faut voir si on peut pas les incruster dans certaines classes pour que ce soit plus propre.
 
 ## dark mode
-Si on a le temps on peut gérer le dark mode mais c'est moins grave
+dark mode presque fini, j'arrive juste pas a refresh le drop down menu quand on passe en dark
 
 j'ai aussi créé un dossier idées de design, j'ai fait un truc trèèèès vite fait sur figma mais on pourra faire des trucs plus aboutis pour la version finale
 
