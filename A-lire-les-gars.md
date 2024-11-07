@@ -1,7 +1,7 @@
 J'ai avancé dans le code pour le MVP.
 La plupart est fait mais il rest edu boulot les gars
 
-Il faut, pour finir le MVP : QUI JE RAPPELLE EST CE VENDREDI !!!!
+Il faut, pour finir le MVP : QUI JE RAPPELLE EST CE VENDREDI !!!! - bah nn c'est jeudi my bad
 
 ## Set
 C'est fait par bibi
