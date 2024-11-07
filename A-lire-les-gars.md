@@ -10,7 +10,7 @@ C'est fait par bibi
 j'ai écrit les fonctions qui permettent de faire ca mais il faut trouver un moyen d'avoir comme une 'mémoire' et je capte pas comment donc je fais appel à votre génie
 
 ## chemin
-J'ai un problème de chemin, à la ligne 181 (actuelle) le code ne trouve pas l'image mais ca c'est pas grave pour le mvp. par contre j'ai du mettre un chemin absolu pour aller lire à écrire dans le .csv pcq je n'arrive pas à l'atteindre et je trouve ca bizarre ...
+réglé, plus qu'à modifie le code
 
 ## Mise en page
 +- fait par bibi, ca reste à améliorer mais je vous laisse l'honneur
