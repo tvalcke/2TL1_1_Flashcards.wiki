@@ -6,8 +6,6 @@ A faire :
 
 * Régler occurence des cartes ratées
 
-* Réorganiser le code(C mochh)
-
 * Décrire chacun 5 méthodes (Pre et Post en commentaires)
 
 * Refaire uml (draw.io)
