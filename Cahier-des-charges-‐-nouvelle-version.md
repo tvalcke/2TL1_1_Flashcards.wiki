@@ -158,3 +158,6 @@ L'application sera considérée réussie si elle :
 - **Intègre efficacement le SRS** pour une mémorisation optimale.
 - **Fournit une interface intuitive et engageante** avec des options de suivi de progression motivantes. 
 
+
+---
+Cahier des charges rédigé à l'aide d'une IA - ChatGPT
