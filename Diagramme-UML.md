@@ -15,3 +15,5 @@ Ce diagramme UML décrit une application de révision basée sur des flashcards,
 6. **Statistics** calcule et affiche les progrès de l’utilisateur dans l'application. Elle possède des méthodes pour calculer le progrès (`calculate_progress()`), générer des graphiques (`generate_graphics()`) et afficher les résultats (`display()`). **Application** utilise les statistiques pour évaluer les performances de révision.
 
 Ce modèle montre comment **Application** centralise la gestion des flashcards, des rappels, des badges et des statistiques pour une expérience d’apprentissage enrichie et engageante.
+
+La description du diagramme à été réalisé avec l'aide de ChatGPT.
