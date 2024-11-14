@@ -1,2 +1,1 @@
-
-![UML2](https://github.com/user-attachments/assets/727712a3-a77d-4d63-a129-0932226f9bd7)
+![Diagramme_UML_flashcards](https://github.com/user-attachments/assets/8e787c50-baad-4657-ad04-c94e428936a8)
