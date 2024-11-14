@@ -16,4 +16,4 @@ Ce diagramme UML décrit une application de révision basée sur des flashcards,
 
 Ce modèle montre comment **Application** centralise la gestion des flashcards, des rappels, des badges et des statistiques pour une expérience d’apprentissage enrichie et engageante.
 
-La description du diagramme à été réalisé avec l'aide de ChatGPT.
+**La description du diagramme à été réalisé avec l'aide de ChatGPT.**
