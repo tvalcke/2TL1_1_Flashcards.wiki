@@ -1,4 +1,4 @@
-![Diagramme_UML_flashcards(2)](https://github.com/user-attachments/assets/4c2c74b4-c992-45a1-a381-ccb21e98ca47)
+![UML_Version3](https://github.com/user-attachments/assets/d1d3a4b1-e1a2-4969-b81c-d76083c890d3)
 
 Ce diagramme UML décrit une application de révision basée sur des flashcards, intégrant des rappels, des statistiques et des récompenses sous forme de badges.
 
