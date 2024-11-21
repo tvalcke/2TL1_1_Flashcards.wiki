@@ -1,5 +1,8 @@
 
-[Diag.drawio.pdf](https://github.com/user-attachments/files/17844838/Diag.drawio.pdf)
+[Diag.drawio.pdf](https://github.com/user-attachments/files/17844838/Diag.drawio.pdf) - version PDF
+--
+![diag drawio](https://github.com/user-attachments/assets/890461f4-5658-44cf-9fac-5102d2cda808)
+
 
 Ce diagramme UML décrit une application de révision basée sur des flashcards, intégrant des rappels, des statistiques et des récompenses sous forme de badges.
 
