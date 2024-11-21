@@ -7,3 +7,9 @@ A faire :
 * Régler occurence des cartes ratées
 
 * Refaire uml (draw.io)
+
+* changer statistiques --> renvoyer les données dans l'app pour générer graphique
+
+* UML - mettre agrrégation entre app et group
+
+* spécifier cdc sur répétition espacée
