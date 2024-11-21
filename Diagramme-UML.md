@@ -11,6 +11,6 @@ Pour les rappels et la révision SRS, nous avons décidé de faire 2 méthodes d
 -	La première est un élément directement accessible dans l’application qui permettra de paramétrer l’heure des rappels journaliers.
 -	La deuxième est une méthode autonome qui créera un rappel une fois la session de révision terminée, un groupe de révision sera créé à partir des cartes n’ayant pas eu un niveau de révision adéquat (Ce choix justifie le lien entre les rappels et les groupes, car ce sont les groupes qui déterminent les cartes à prioriser, et non les cartes individuellement.).
 
-Le mode de révision sera simplement actualisé par l’application.
+Le mode de révision sera simplement actualisé via l’application.
 
-Les badges seront obtenables via les statistiques, l’application fera monter les points d’expérience dans les stats et une fois un palier atteint, une demande sera envoyée pour débloquer le prochain badge.
+Les badges seront obtenables via les statistiques, l’application fera monter les points d’expérience dans les stats lors des activités de révision. Une fois un palier atteint, une demande sera automatiquement envoyée pour débloquer le prochain badge.
