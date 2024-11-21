@@ -13,3 +13,5 @@ A faire :
 * spécifier cdc sur répétition espacée
 
 * import_flash°from_csv --> réércir avec des raise error
+
+* réorga le code en fct du UML
