@@ -12,4 +12,5 @@ Pour les rappels et la révision SRS, nous avons décidé de faire 2 méthodes d
 -	La deuxième est une méthode autonome qui créera un rappel une fois la session de révision terminée, un groupe de révision sera créé à partir des cartes n’ayant pas eu un niveau de révision adéquat (Expliquant pourquoi les rappels sont reliés aux groupes et non aux cartes).
 
 Le mode de révision sera simplement actualisé par l’application.
+
 Les badges seront obtenables via les statistiques, l’application fera monter les points d’expérience dans les stats et une fois un palier atteint, une demande sera envoyée pour débloquer le prochain badge.
