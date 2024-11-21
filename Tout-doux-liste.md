@@ -6,6 +6,4 @@ A faire :
 
 * Régler occurence des cartes ratées
 
-* Décrire chacun 5 méthodes (Pre et Post en commentaires)
-
 * Refaire uml (draw.io)
