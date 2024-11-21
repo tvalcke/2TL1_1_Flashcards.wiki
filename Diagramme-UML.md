@@ -4,20 +4,11 @@
 ![diag drawio](https://github.com/user-attachments/assets/890461f4-5658-44cf-9fac-5102d2cda808)
 
 
-Ce diagramme UML décrit une application de révision basée sur des flashcards, intégrant des rappels, des statistiques et des récompenses sous forme de badges.
+Pour réaliser ce diagramme UML, il a fallu faire de nombreux choix par rapport à la logistique entre chaque élément, voici quelques notes quant à notre réflexion :
 
-1. **Application** est la classe principale, qui centralise les fonctionnalités de gestion des flashcards, des rappels, des badges et des statistiques. Elle peut créer des flashcards, importer des cartes à partir d'un fichier CSV, envoyer des rappels, débloquer des badges et afficher des statistiques de révision.
-
-2. **Flashcard** représente une carte de révision, contenant un titre, une question, une réponse et un niveau de révision. Elle est associée à l'**Application**, qui peut en créer plusieurs. La classe contient des méthodes pour réviser (`review()`) et évaluer les réponses (`evaluate_response()`).
-
-3. **Set** est un regroupement de plusieurs flashcards. La relation de composition entre **Set** et **Flashcard** signifie que chaque ensemble est constitué d'au moins une carte. L'application peut utiliser des ensembles de cartes pour organiser la révision.
-
-4. **Reminder** permet d’envoyer des notifications à l'utilisateur pour réviser des flashcards spécifiques. **Application** peut déclencher plusieurs rappels à des dates et heures définies. Chaque rappel contient une liste de cartes à réviser, et la méthode `send_reminder()` est utilisée pour notifier l'utilisateur.
-
-5. **Badge** représente un système de récompense. Chaque badge possède un nom, une description et une condition de réussite. **Application** peut débloquer des badges en fonction des progrès de l’utilisateur, ce qui motive l’apprentissage. La méthode `assign_badge()` permet d’attribuer un badge une fois les conditions remplies.
-
-6. **Statistics** calcule et affiche les progrès de l’utilisateur dans l'application. Elle possède des méthodes pour calculer le progrès (`calculate_progress()`), générer des graphiques (`generate_graphics()`) et afficher les résultats (`display()`). **Application** utilise les statistiques pour évaluer les performances de révision.
-
-Ce modèle montre comment **Application** centralise la gestion des flashcards, des rappels, des badges et des statistiques pour une expérience d’apprentissage enrichie et engageante.
-
-**La description du diagramme à été réalisé avec l'aide de ChatGPT.**
+Les groupe de cartes seront composés de plusieurs flashcards via une agrégation, ces mêmes groupes seront ceux utilisé par l’application pour les sessions de révision.
+Pour les rappels et la révision SRS, nous avons décidé de faire 2 méthodes de création de rappels :
+-	La première est un élément directement accessible dans l’application qui permettra de paramétrer l’heure des rappels journaliers.
+-	La deuxième est une méthode autonome qui créera un rappel une fois la session de révision terminée, un groupe de révision sera créé à partir des cartes n’ayant pas eu un niveau de révision adéquat (Expliquant pourquoi les rappels sont reliés aux groupes et non aux cartes).
+Le mode de révision sera simplement actualisé par l’application.
+Les badges seront obtenables via les statistiques, l’application fera monter les points d’expérience dans les stats et une fois un palier atteint, une demande sera envoyée pour débloquer le prochain badge.
