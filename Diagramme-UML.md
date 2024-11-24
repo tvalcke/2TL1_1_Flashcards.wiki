@@ -1,6 +1,4 @@
-
-![uml4](https://github.com/user-attachments/assets/647ed29b-f46f-4917-b973-545987d4356f)
-
+![image](https://github.com/user-attachments/assets/3b22db90-c03b-4864-8c78-baf9773bd599)
 
 Pour réaliser ce diagramme UML, il a fallu faire de nombreux choix par rapport à la logistique entre chaque élément, voici quelques notes quant à notre réflexion :
 
