@@ -1,7 +1,5 @@
 
-[Diag.drawio.pdf](https://github.com/user-attachments/files/17844838/Diag.drawio.pdf) - version PDF
---
-![diag drawio](https://github.com/user-attachments/assets/890461f4-5658-44cf-9fac-5102d2cda808)
+![uml4](https://github.com/user-attachments/assets/647ed29b-f46f-4917-b973-545987d4356f)
 
 
 Pour réaliser ce diagramme UML, il a fallu faire de nombreux choix par rapport à la logistique entre chaque élément, voici quelques notes quant à notre réflexion :
