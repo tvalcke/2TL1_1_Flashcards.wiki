@@ -8,10 +8,10 @@ A faire :
 
 * changer statistiques --> renvoyer les données dans l'app pour générer graphique
 
-* UML - mettre agrrégation entre app et group
-
 * spécifier cdc sur répétition espacée
 
 * import_flash°from_csv --> réércir avec des raise error
 
 * réorga le code en fct du UML
+
+* ajouter un scroll sur l'app
