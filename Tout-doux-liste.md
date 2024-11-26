@@ -14,4 +14,4 @@ A faire :
 
 * réorga le code en fct du UML
 
-* ajouter un scroll sur l'app
+* ajouter un scroll sur l'app / ou / faire en sortte quze la taille des trucs soient adaptatifs à l'écran utilisé
